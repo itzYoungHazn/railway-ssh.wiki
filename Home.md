@@ -1,1 +1,1 @@
-Welcome to the railway-ssh wiki!
+Just A Stupid Wiki )
